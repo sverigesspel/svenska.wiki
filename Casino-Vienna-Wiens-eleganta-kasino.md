@@ -1,6 +1,7 @@
 När den österrikiska huvudstaden Wien kommer på tal tänker man kanske inte i första hand på casinon, utan snarare på Mozart, Habsburg palats och så vidare. Det är dock så att ett av hela Europas kanske finaste casinon ligger just i Wien. Och inte nog med det! Det ligger i ett palats dessutom!
 
 Esterhazy palatset heter detta palats, som byggdes redan på 1400-talet och som gör att casinot genast blir väldigt elegant och precis sådant som man föreställer sig att casinon var förr.
+               ![Casino Vienna - Wiens eleganta kasino ](https://pnimg.net/w/articles/4/560/d3c089f902.png)
 
 **Spelutbud**
 
